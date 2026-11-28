@@ -22,7 +22,7 @@ export const passos = [
 ];
 
 export const contato = {
-  cidade: 'Umuarama - PR',
+  cidade: 'Cascavel - PR',
   email: 'contato@onstock.com.br',
   horario: 'Segunda a sexta, das 8h às 18h',
 };
