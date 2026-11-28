@@ -2,6 +2,8 @@
 
 Landing page em React + Vite com formulário de contato que envia e-mail por **Netlify Functions** (API da Brevo).
 
+**Site publicado:** https://onstock-landing-gabriel.netlify.app
+
 ## Rodar no PC
 ```
 npm install
